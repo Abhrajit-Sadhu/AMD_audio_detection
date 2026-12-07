@@ -1,0 +1,16 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Private configuration
+.env
+
+# Robot recordings and inspection logs
+recordings/
+
+# Original MIMII audio dataset
+dataset/mimii/audio/
